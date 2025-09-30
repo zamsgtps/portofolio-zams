@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Portofolio</div>
+    <ul>
+      <li><a href="#store">STORE</a></li>
+      <li><a href="#projects">PROJECT</a></li>
+      <li><a href="#contact">KONTAK</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="https://files.catbox.moe/0x5xyi.jpg" alt="Logo" class="hero-logo">
+    <h1>Halo, Saya zamsXd</h1>
+    <p>Saya adalah Web Developer ahli dalam membangun aplikasi web modern yang elegan, responsif, dan penuh fungsi. 
+       Berikut layanan & progress project saya.</p>
+  </section>
+
+  <!-- Store -->
+  <section class="store" id="store">
+    <h2>🛒 Store</h2>
+    <div class="store-list">
+      <div class="store-item"><h3>Open Panel Pterodactyl Private</h3><p>Panel private premium dengan fitur lengkap.</p></div>
+      <div class="store-item"><h3>Reseller Panel</h3><p>Harga: 2K PERMA</p></div>
+      <div class="store-item"><h3>ADP</h3><p>Harga: 5K</p></div>
+      <div class="store-item"><h3>PT Panel</h3><p>Harga: 10K</p></div>
+      <div class="store-item"><h3>Owner Panel</h3><p>Harga: 15K</p></div>
+    </div>
+    <div class="store-footer">
+      ⚡ SERVER MASIH SEPI — SPEK R16C4 ⚡<br>
+      Minat? langsung pencet bagian <strong>KONTAK</strong> 👇
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2>📊 Progress Project</h2>
+    <div class="progress-item">
+      <div class="progress-label">Script Bot Telegram</div>
+      <div class="progress-bar">
+        <div class="progress-fill" data-percent="45">0%</div>
+      </div>
+    </div>
+    <div class="progress-item">
+      <div class="progress-label">Script Bot WhatsApp</div>
+      <div class="progress-bar">
+        <div class="progress-fill" data-percent="21">0%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="contact" id="contact">
+    <h2>📬 Hubungi Saya</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Nama" required>
+      <input type="text" id="telegram" placeholder="ID Telegram" required>
+      <textarea id="message" rows="5" placeholder="Pesan Anda..." required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h3></h3>
+      <p></p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
