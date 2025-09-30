@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+* {margin:0;padding:0;box-sizing:border-box;font-family:"Inter",sans-serif;}
+body {
+  background:#0f172a;
+  color:#fff;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+h1,h2,h3{font-weight:700;}
+section{padding:100px 20px;max-width:1200px;margin:auto;}
+
+/* Navbar */
+nav {
+  position:fixed;top:0;left:0;width:100%;
+  background:rgba(15,23,42,0.8);backdrop-filter:blur(10px);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 50px;z-index:1000;border-bottom:1px solid rgba(255,255,255,0.1);
+}
+nav .logo{font-size:22px;font-weight:bold;color:#38bdf8;}
+nav ul{display:flex;list-style:none;gap:30px;}
+nav ul li a{color:white;text-decoration:none;font-weight:500;transition:.3s;}
+nav ul li a:hover{color:#38bdf8;}
+
+/* Hero */
+.hero {
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  height:100vh;text-align:center;padding:0 20px;
+}
+.hero h1{font-size:56px;margin-bottom:20px;color:#38bdf8;}
+.hero p{font-size:20px;max-width:700px;opacity:.85;}
+.hero-logo {
+  width: 120px;height: auto;margin-bottom: 25px;
+  border-radius: 20px;box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  animation: floatLogo 3s ease-in-out infinite;
+}
+@keyframes floatLogo {
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* Store */
+.store h2 {text-align:center;font-size:36px;margin-bottom:40px;color:#38bdf8;}
+.store-list {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;
+}
+.store-item {
+  background:rgba(255,255,255,0.05);padding:25px;border-radius:18px;backdrop-filter:blur(15px);
+  transition:transform .3s ease, background .3s ease;box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+.store-item:hover {transform:translateY(-8px);background:rgba(255,255,255,0.1);}
+.store-item h3{font-size:20px;margin-bottom:10px;}
+.store-item p{opacity:.8;font-size:16px;}
+.store-footer {text-align:center;margin-top:50px;font-size:18px;font-weight:500;opacity:0.9;}
+
+/* Projects */
+.projects h2 {text-align:center;font-size:36px;margin-bottom:40px;color:#38bdf8;}
+.progress-item{margin-bottom:25px;}
+.progress-label{margin-bottom:8px;font-weight:600;}
+.progress-bar {
+  width:100%;background:rgba(255,255,255,0.1);
+  border-radius:20px;overflow:hidden;height:28px;
+}
+.progress-fill {
+  height:100%;width:0;border-radius:20px;
+  background:linear-gradient(90deg,#00c6ff,#0072ff);
+  display:flex;align-items:center;justify-content:flex-end;
+  padding-right:12px;font-size:14px;font-weight:600;color:#fff;
+  transition:width 1.2s ease-in-out;
+}
+
+/* Kontak */
+.contact h2 {text-align:center;font-size:36px;margin-bottom:40px;color:#38bdf8;}
+form {max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+form input, form textarea {
+  padding:14px;border:none;border-radius:12px;
+  background:rgba(255,255,255,0.1);color:#fff;font-size:16px;outline:none;
+}
+form button {
+  padding:14px;border:none;border-radius:12px;
+  background:linear-gradient(90deg,#00c6ff,#0072ff);
+  color:white;font-size:16px;font-weight:600;cursor:pointer;transition:transform .2s;
+}
+form button:hover{transform:scale(1.05);}
+
+/* Popup */
+.popup {
+  position: fixed;top: 0;left: 0;width: 100%;height: 100%;
+  display: none;justify-content: center;align-items: center;
+  background: rgba(0,0,0,0.6);backdrop-filter: blur(5px);z-index: 2000;
+}
+.popup-content {
+  background: #1e293b;padding: 30px;border-radius: 16px;text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);animation: popIn .3s ease;
+}
+.popup-content.success h3 {color: #38bdf8;}
+.popup-content.error h3 {color: #f87171;}
+.popup-content p {margin-bottom: 20px;opacity: 0.85;}
+.popup-content button {
+  padding: 10px 20px;border: none;border-radius: 10px;
+  background: linear-gradient(90deg,#00c6ff,#0072ff);
+  color: white;font-weight: 600;cursor: pointer;transition: transform .2s;
+}
+.popup-content button:hover {transform: scale(1.05);}
+@keyframes popIn {from{transform:scale(0.8);opacity:0;}to{transform:scale(1);opacity:1;}}
